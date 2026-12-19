@@ -1,0 +1,10 @@
+{
+  "claps": false,
+  "wake_word": false,
+  "sensitivity": "normal",
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+5%",
+  "duck": 0.2,
+  "hotkey_mute": "Ctrl+Alt+Z",
+  "hotkey_power": ""
+}

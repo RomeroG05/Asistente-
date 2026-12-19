@@ -1,0 +1,19 @@
+# Jarvis (doble aplauso). Instalar con: uv pip install -r requirements.txt
+numpy
+sounddevice
+faster-whisper            # Whisper en la GPU (y su VAD)
+nvidia-cublas-cu12        # CUDA para Whisper sin instalar el CUDA Toolkit
+nvidia-cudnn-cu12>=9,<10
+nvidia-cuda-nvrtc-cu12
+httpx                     # Ollama
+aiohttp                   # interfaz web + WebSocket
+filelock
+psutil
+nvidia-ml-py              # GPU en el panel de sistema
+pycaw                     # volumen por aplicación
+comtypes
+screen-brightness-control # brillo del portátil
+spotipy                   # Spotify Connect
+# livekit                 # sólo si se activa BARGE_IN_VOICE (cancelación de eco)
+edge-tts                  # voz de Jarvis (Microsoft, gratuita)
+python-docx               # crear documentos .docx por voz (files.py)

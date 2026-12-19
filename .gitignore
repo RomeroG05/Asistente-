@@ -1,0 +1,30 @@
+# Entornos y compilación
+.venv/
+__pycache__/
+*.py[cod]
+ui/node_modules/
+ui/dist/
+*.tsbuildinfo
+ui/.impeccable/
+
+# Datos de sesión y configuración privada
+.env
+.env.*
+.cache*
+spotify_client_id.txt
+spotify_token.json
+spotify_permiso_pedido.txt
+ajustes.json
+frases.json
+volumenes_guardados.json
+brain_home/
+cache/
+diagnostico.txt
+clap_wake.lock
+*.log
+*.bak
+*.pcm
+*.wav
+*.lnk
+Thumbs.db
+desktop.ini
